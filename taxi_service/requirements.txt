@@ -1,0 +1,6 @@
+Django
+djangorestframework
+django-filter
+django-simple-history
+django-import-export
+Pillow>=10.0.0

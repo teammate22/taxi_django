@@ -1,0 +1,16 @@
+<h1>Заказы</h1>
+
+<a href="{% url 'order_create' %}">Создать заказ</a>
+
+<ul>
+    {% for order in orders %}
+        <li>
+            Заказ #{{ order.id }} —
+            {{ order.client }} —
+            {{ order.status }}
+
+            <a href="{% url 'order_edit' order.id %}">Редактировать</a>
+            <a href="{% url 'order_delete' order.id %}">Удалить</a>
+        </li>
+    {% endfor %}
+</ul>
